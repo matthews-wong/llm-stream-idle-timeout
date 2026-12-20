@@ -9,6 +9,7 @@ from .guard import (
     read_stream,
 )
 from .provider import FakeStreamProvider, Request, StreamProvider
+from .retry import read_with_retry
 
 __all__ = [
     "COMPLETE",
@@ -22,4 +23,5 @@ __all__ = [
     "StreamResult",
     "TOTAL_TIMEOUT",
     "read_stream",
+    "read_with_retry",
 ]
